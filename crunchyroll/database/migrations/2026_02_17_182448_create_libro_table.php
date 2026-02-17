@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('libros', function (Blueprint $table) {
             //
             $table->id();
-            $table->string('autor');
             $table->string('titulo');
+            $table->string('autor');
             $table->string('descripcion');
             $table->integer('anio');
             $table->string('genero');
